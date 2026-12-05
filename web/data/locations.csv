@@ -1,0 +1,13 @@
+id,office_name,city,country,region,is_hq,address,phone,latitude,longitude
+san-mateo,"HQ: San Mateo, CA",San Mateo,United States,Americas,1,"2950 S. Delaware Street, Suite 201, San Mateo, CA 94403",+1 855 747 6767,37.563,-122.3255
+denver,"Denver, CO",Denver,United States,Americas,0,"1200 17th St, Suite 25-00, Denver, CO 80202",+1 855 747 6767,39.7392,-104.9903
+bellevue,"Bellevue, WA",Bellevue,United States,Americas,0,"10900 NE 8th St., Suite 600, Bellevue, WA 98004",,47.6101,-122.2015
+boston,"Boston, MA",Boston,United States,Americas,0,"1 Federal St., Floor 22, Suite C, Boston, MA 02110",,42.3601,-71.0589
+chennai,"Chennai, India",Chennai,India,APAC,0,"Global Infocity, Block B, 40 MGR Road, Chennai 600 096",+91 44 6667 8040,13.0827,80.2707
+bangalore,"Bangalore, India",Bangalore,India,APAC,0,"Campus 32, 5th floor, RMZ EcoWorld, Sarjapur,, Marathahalli Outer Ring Road,, Bhoganahalli Village,, Varthur Hobli, Bengaluru East Taluk,, Bengaluru — 560103",+91 44 6667 8040,12.9716,77.5946
+hyderabad,"Hyderabad, India",Hyderabad,India,APAC,0,"Sky Two, Wing A | 13th Floor,, Prestige Sky Tech, ISB Road,, Nanakramguda, Hyderabad, Telangana 500032",+91 44 6667 8072,17.385,78.4867
+paris,"Paris, France",Paris,France,EMEA,0,"Freshworks SAS, 32 Avenue de l'Opéra, 2nd Floor, 75002 Paris, France",,48.8566,2.3522
+utrecht,"Utrecht, Netherlands",Utrecht,Netherlands,EMEA,0,"Stationsplein 32, 3511 ED Utrecht",+31 85 001 3362,52.0907,5.1214
+london,"London, UK",London,UK,EMEA,0,"79 Hatton Garden, London EC1N 8JS",+44 8081 698 824,51.5072,-0.1276
+berlin,"Berlin, Germany",Berlin,Germany,EMEA,0,"Neue Grünstraße 17, 10179 Berlin",+49 305 884 9246,52.52,13.405
+sydney,"Sydney, Australia",Sydney,Australia,APAC,0,"135 King St, Suite 2126,, Sydney NSW 2000, Australia",+61 1800 861 302,-33.8688,151.2093

@@ -1,0 +1,1223 @@
+{
+  "company": {
+    "name": "Freshworks",
+    "legal_name": "Freshworks Inc.",
+    "ticker": "FRSH",
+    "exchange": "Nasdaq",
+    "cik": "0001544522",
+    "sic_description": "Services-Prepackaged Software",
+    "founded_year": 2010,
+    "founded_location": "Chennai, India",
+    "headquarters": "San Mateo, California, United States",
+    "industry": "Technology Information technology Software development Cloud computing",
+    "revenue_reported": "US$ 838.8 million (2025)",
+    "net_income_reported": "US$183.7 million (2025)",
+    "operating_income_reported": "US$13.2 million (2025)",
+    "employee_count_reported": "~5,300 (2025)",
+    "website": "https://www.freshworks.com/",
+    "social_links": {
+      "linkedin": "https://linkedin.com/company/freshworks-inc",
+      "twitter": "https://twitter.com/FreshworksInc",
+      "facebook": "https://www.facebook.com/FreshworksInc",
+      "youtube": "https://www.youtube.com/c/FreshworksInc"
+    },
+    "ai_executive_summary": "Freshworks Inc. (NASDAQ: FRSH) is an enterprise cloud SaaS provider founded in 2010 in Chennai, India and headquartered in San Mateo, California. The company delivers AI-assisted IT Service Management (EX), Customer Experience (CX), and CRM software across 12 global offices, reporting US$838.8M in 2025 revenue and ~5,300 employees.",
+    "business_pillars": [
+      "CRM",
+      "Customer Service",
+      "IT and Employee Service"
+    ],
+    "partner_stats": [
+      {
+        "label": "Channel partners",
+        "value": "500+"
+      },
+      {
+        "label": "Technology partners",
+        "value": "400+"
+      },
+      {
+        "label": "Affiliate marketing partners",
+        "value": "5,000+"
+      },
+      {
+        "label": "Countries with partner presence",
+        "value": "80+"
+      }
+    ],
+    "recent_sec_filings": [
+      {
+        "form": "8-K",
+        "filing_date": "2026-11-30"
+      },
+      {
+        "form": "10-Q",
+        "filing_date": "2026-11-03"
+      },
+      {
+        "form": "8-K",
+        "filing_date": "2026-11-03"
+      },
+      {
+        "form": "10-Q",
+        "filing_date": "2026-08-04"
+      },
+      {
+        "form": "8-K",
+        "filing_date": "2026-08-04"
+      },
+      {
+        "form": "8-K",
+        "filing_date": "2026-07-28"
+      },
+      {
+        "form": "8-K",
+        "filing_date": "2026-05-29"
+      },
+      {
+        "form": "8-K",
+        "filing_date": "2026-05-14"
+      }
+    ],
+    "sources": [
+      "https://www.freshworks.com/company/about/",
+      "https://www.freshworks.com/company/leadership/",
+      "https://www.freshworks.com/contact-us/",
+      "https://www.freshworks.com/products/",
+      "https://www.freshworks.com/company/partners/",
+      "https://www.freshworks.com/company/newsroom/",
+      "https://en.wikipedia.org/api/rest_v1/page/summary/Freshworks",
+      "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text|links|externallinks",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q117782453.json",
+      "https://data.sec.gov/submissions/CIK0001544522.json"
+    ]
+  },
+  "executives": [
+    {
+      "id": "dennis-woodside",
+      "name": "Dennis Woodside",
+      "title": "CEO and President & Board Director",
+      "role_tier": "C-Suite",
+      "department": "Executive Office",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": true,
+      "status": "Active",
+      "ai_summary": "Dennis Woodside is the CEO and President of Freshworks. He joined Freshworks as President in 2022.",
+      "bio": "Dennis Woodside is the CEO and President of Freshworks. He joined Freshworks as President in 2022. Dennis has spent more than two decades at innovative companies in Silicon Valley. Previous roles include Chief Operating Officer of Dropbox and sales and strategy leadership roles at Google for more than 10 years, including CEO of Motorola Mobility after Google acquired the company. \nDennis serves on the board of the Boys & Girls Club of the Peninsula in California and previously served on the boards of the American Red Cross and ServiceNow. Dennis holds a B.S. in Industrial Relations from Cornell University and a J.D. from Stanford Law School.",
+      "prior_companies": [
+        "Google",
+        "Dropbox",
+        "Motorola Mobility",
+        "ServiceNow"
+      ],
+      "education": [
+        "BS in Industrial Relations from Cornell University",
+        "JD from Stanford Law School"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/dennis-woodside-341302/",
+      "image_url": "https://dam.freshworks.com/m/a1b0249ce54ed08/webimage-Dennis_928_620.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "kady-srinivasan",
+      "name": "Kady Srinivasan",
+      "title": "Chief Marketing Officer",
+      "role_tier": "C-Suite",
+      "department": "Marketing & Revenue",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "status": "Active",
+      "ai_summary": "Kady Srinivasan is the Chief Marketing Officer of Freshworks and previously the CMO of You.com, the leading AI Search Infrastructure platform for Enterprises. A globally recognized marketing leader, she has steered three companies to IPOs\u2014Dropbox, Klaviyo, and Owlet\u2014and prior to that served as CMO of Lightspeed Commerce (NYSE: LSPD).",
+      "bio": "Kady Srinivasan is the Chief Marketing Officer of Freshworks and previously the CMO of You.com, the leading AI Search Infrastructure platform for Enterprises. A globally recognized marketing leader, she has steered three companies to IPOs\u2014Dropbox, Klaviyo, and Owlet\u2014and prior to that served as CMO of Lightspeed Commerce (NYSE: LSPD). She has been recognized multiple times as one of the Top CMOs in the world. Known for her \u201cgear-shifting\u201d growth playbook, Kady specializes in scaling companies through bold go-to-market strategies and hybrid motions (SLG, PLG and Partner led). She also serves as advisor for high growth companies like High Touch, as an investor and holds computer science degree from Bangalore University and an MBA from UNC Chapel Hill.",
+      "prior_companies": [
+        "Dropbox",
+        "You.com",
+        "Klaviyo",
+        "Lightspeed Commerce",
+        "Owlet",
+        "High Touch"
+      ],
+      "education": [
+        "computer science degree from Bangalore University",
+        "MBA from UNC Chapel Hill"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/kadysrinivasan/",
+      "image_url": "https://dam.freshworks.com/m/4c8597e4f7013a8b/webimage-kady-headshot-2.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "tyler-sloat",
+      "name": "Tyler Sloat",
+      "title": "Chief Financial Officer and Chief Operating Officer",
+      "role_tier": "C-Suite",
+      "department": "Finance & Operations",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "status": "Active",
+      "ai_summary": "Tyler Sloat is Chief Financial Officer and Chief Operating Officer at Freshworks, a role he assumed in 2024 when the company united financial and operational leadership under one executive. He oversees accounting, finance, IT, security, workplace, revenue operations, and revenue enablement.",
+      "bio": "Tyler Sloat is Chief Financial Officer and Chief Operating Officer at Freshworks, a role he assumed in 2024 when the company united financial and operational leadership under one executive. He oversees accounting, finance, IT, security, workplace, revenue operations, and revenue enablement. \nTyler joined Freshworks as CFO in 2020 and helped guide the company through its 2021 Nasdaq IPO. Before Freshworks, he spent nearly a decade as CFO of Zuora, where he led the finance organization from startup through its 2018 IPO and into its first years as a public company. Earlier in his career, he held executive finance roles at NetApp and Siebel Systems.\nTyler currently serves on the board of Hinge Health and has previously held board positions at Oanda and Compass. He holds an MBA from Stanford University, a B.A. from Boston College and is a CPA (inactive) in the state of California.",
+      "prior_companies": [
+        "Zuora"
+      ],
+      "education": [
+        "BA from Boston College and is a CPA (inactive) in the state of California"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/tylersloat/",
+      "image_url": "https://dam.freshworks.com/m/4388258c64a80102/webimage-Tyler_928_620.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "enrique-ortegon",
+      "name": "Enrique Ortegon",
+      "title": "Interim Global Revenue Officer",
+      "role_tier": "C-Suite",
+      "department": "Marketing & Revenue",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "status": "Active",
+      "ai_summary": "Enrique Ortegon is Interim Chief Revenue Officer at Freshworks, leading the global go-to-market organization. Appointed in November 2026, he oversees sales, customer success, and customer experience to drive mid-market and enterprise growth.",
+      "bio": "Enrique Ortegon is Interim Chief Revenue Officer at Freshworks, leading the global go-to-market organization. Appointed in November 2026, he oversees sales, customer success, and customer experience to drive mid-market and enterprise growth. Previously, Enrique served as SVP and GM of Americas Field Sales after joining Freshworks in October 2025. He brings over two decades of SaaS leadership experience, including roles at DocuSign and Salesforce, and holds an MBA from Stanford Graduate School of Business.",
+      "prior_companies": [
+        "Salesforce"
+      ],
+      "education": [
+        "MBA from Stanford Graduate School of Business"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/eortegon/",
+      "image_url": "https://dam.freshworks.com/asset/40be8386-1e39-4452-a6b4-34932f9fc5e0/thumbnail/webimage-enrique-ortegon-headshot",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "johanna-jackman",
+      "name": "Johanna Jackman",
+      "title": "Chief People Officer",
+      "role_tier": "C-Suite",
+      "department": "People & Culture",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "status": "Active",
+      "ai_summary": "Johanna Jackman (JJ), Chief People Officer, is responsible for the company\u2019s global human resources strategy and operations, which oversees HR business partnerships, talent acquisition and employee development, facilities, compensation and benefits, corporate social responsibility programs, and diversity, equity, and inclusion strategy. Prior to joining Freshworks, JJ held several executive positions at prominent technology companies, including CPO at Airtable, CHRO at Pure Storage, and Vice President of HR at LinkedIn.",
+      "bio": "Johanna Jackman (JJ), Chief People Officer, is responsible for the company\u2019s global human resources strategy and operations, which oversees HR business partnerships, talent acquisition and employee development, facilities, compensation and benefits, corporate social responsibility programs, and diversity, equity, and inclusion strategy. Prior to joining Freshworks, JJ held several executive positions at prominent technology companies, including CPO at Airtable, CHRO at Pure Storage, and Vice President of HR at LinkedIn. She serves on the board of directors for Grafana Labs and holds a Bachelor of Business degree from the Queensland University of Technology, Australia.",
+      "prior_companies": [],
+      "education": [
+        "Bachelor of Business degree from the Queensland University of Technology, Australia"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/johannajackman/",
+      "image_url": "https://dam.freshworks.com/m/1ba10deab2b09cbd/webimage-Johanna_928_620.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "murali-swaminathan",
+      "name": "Murali Swaminathan",
+      "title": "Chief Technology Officer",
+      "role_tier": "C-Suite",
+      "department": "Technology & Product",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "status": "Active",
+      "ai_summary": "Murali Swaminathan joined Freshworks as Chief Technology Officer in September 2024. Swaminathan is responsible for Freshworks\u2019 technology roadmap and strategy, leading the company\u2019s global engineering and architecture teams.",
+      "bio": "Murali Swaminathan joined Freshworks as Chief Technology Officer in September 2024. Swaminathan is responsible for Freshworks\u2019 technology roadmap and strategy, leading the company\u2019s global engineering and architecture teams. With over 30 years of experience in software engineering, he has held leadership roles at ServiceNow, Recommind (now OpenText), and CA Technologies (now Broadcom), where he delivered scalable, secure solutions that enabled digital transformation and business agility. Murali holds a master\u2019s degree in Software Engineering Management from Carnegie Mellon University and a bachelor\u2019s degree in electronics and instrumentation from Annamalai University in India.",
+      "prior_companies": [
+        "ServiceNow"
+      ],
+      "education": [
+        "Annamalai University"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/muraliswaminathan/",
+      "image_url": "https://dam.freshworks.com/m/6fce95a5ee959905/webimage-leadership-headshot-murali-1.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "pam-sergeeff",
+      "name": "Pam Sergeeff",
+      "title": "Chief Legal Officer and General Counsel",
+      "role_tier": "C-Suite",
+      "department": "Legal & Compliance",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "status": "Active",
+      "ai_summary": "Pam Sergeeff is the Chief Legal Officer and general counsel for Freshworks, where she leads the company\u2019s worldwide legal organization, responsible for corporate legal strategy, governance, data protection, privacy, and compliance. Pam was most recently executive Vice President, general counsel, and chief compliance officer at TiVo.",
+      "bio": "Pam Sergeeff is the Chief Legal Officer and general counsel for Freshworks, where she leads the company\u2019s worldwide legal organization, responsible for corporate legal strategy, governance, data protection, privacy, and compliance. Pam was most recently executive Vice President, general counsel, and chief compliance officer at TiVo. Before that, she was executive Vice President and general counsel at Rovi Corporation (which acquired TiVo in 2016) and previously held other senior legal roles at Macrovision and Veritas Software. Pam holds a B.A. in economics from UCLA and a J.D. from UC Berkeley School of Law.",
+      "prior_companies": [],
+      "education": [
+        "BA in economics from UCLA",
+        "JD from UC Berkeley School of Law"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/pamsergeeff/",
+      "image_url": "https://dam.freshworks.com/m/24c4402e3ee4b9fa/webimage-Pam_928_620.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "alex-glanz",
+      "name": "Alex Glanz",
+      "title": "Chief Strategy Officer",
+      "role_tier": "C-Suite",
+      "department": "Corporate Strategy",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "status": "Active",
+      "ai_summary": "Alex is the Chief Strategy Officer of Freshworks, where he is responsible for driving corporate strategy, corporate development, and strategic partnerships. Since joining the company in 2024, he has built a consistent track record of executing growth and innovation strategies to accelerate Freshworks' market leadership.",
+      "bio": "Alex is the Chief Strategy Officer of Freshworks, where he is responsible for driving corporate strategy, corporate development, and strategic partnerships. Since joining the company in 2024, he has built a consistent track record of executing growth and innovation strategies to accelerate Freshworks' market leadership.\nPrior to Freshworks, Alex was EVP of Strategy and Corporate Development at Medallia. He holds an MBA from UCLA Anderson and a Bachelor of Commerce degree from McGill University.",
+      "prior_companies": [],
+      "education": [
+        "Bachelor of Commerce degree from McGill University",
+        "MBA from UCLA Anderson"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/alexglanz/",
+      "image_url": "https://dam.freshworks.com/asset/451fdcb2-659d-44ea-9fcb-4bf983c18e4f/thumbnail/webimage-Alex_v3",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "ryan-manning",
+      "name": "Ryan Manning",
+      "title": "Chief Product and Technology Officer",
+      "role_tier": "C-Suite",
+      "department": "Technology & Product",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "status": "Active",
+      "ai_summary": "Ryan Manning is the Chief Product and Technology Officer of Freshworks, where he leads the company's global product and engineering organizations. He joined Freshworks in August 2026.",
+      "bio": "Ryan Manning is the Chief Product and Technology Officer of Freshworks, where he leads the company's global product and engineering organizations. He joined Freshworks in August 2026.\nRyan came to Freshworks from BMC Helix, where he held senior product leadership roles from 2024 to 2026, most recently as Senior Vice President and Chief Product Officer. His work there spanned the company's IT service management, IT operations management and AI portfolio.\nEarlier in his career, Ryan was Vice President, Product Strategy at Coupa Software, the cloud-based business spend management provider, and co-founded servis.ai, a customer relationship management software company, where he served as Chief Revenue Officer.\nRyan holds a B.S. in Business Administration with an emphasis in Finance from San Diego State University.",
+      "prior_companies": [
+        "BMC Helix"
+      ],
+      "education": [
+        "BS in Business Administration with an emphasis in Finance from San Diego State University"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/rpmanning2/",
+      "image_url": "https://dam.freshworks.com/asset/0d25fab3-97fa-4f91-a8c7-b00c9160f4aa/thumbnail/webimage-Ryan_Manning_928x620",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "roxanne-s-austin",
+      "name": "Roxanne S. Austin",
+      "title": "Chairperson of the Board",
+      "role_tier": "Board of Directors",
+      "department": "Board & Governance",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "status": "Active",
+      "ai_summary": "Austin is the President and CEO of Austin Investment Advisors, a private investment and consulting firm. Until 2023, Roxanne chaired the U.S.",
+      "bio": "Roxanne S. Austin is the President and CEO of Austin Investment Advisors, a private investment and consulting firm. Until 2023, Roxanne chaired the U.S. Mid-Market Investment Advisors Committee of EQT Partners, an investment organization. Roxanne has also served as the President and CEO of Move Networks, Inc., President and CEO of DIRECTV, Inc., EVP and CFO of Hughes Electronics Corporation, and partner at Deloitte & Touche LLP. Currently, she serves on the boards of directors of Verizon Communications, CrowdStrike, and AbbVie. Roxanne holds a B.B.A. in Accounting and Business Administration from the University of Texas at San Antonio.",
+      "prior_companies": [
+        "CrowdStrike",
+        "EQT Partners",
+        "Austin Investment Advisors"
+      ],
+      "education": [
+        "BA in Accounting and Business Administration from the University of Texas at San Antonio"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/roxanne-austin-634604104/",
+      "image_url": "https://dam.freshworks.com/m/730c1ed746cad637/webimage-roxanne.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "johanna-flower",
+      "name": "Johanna Flower",
+      "title": "Independent Director",
+      "role_tier": "Board of Directors",
+      "department": "Board & Governance",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "status": "Active",
+      "ai_summary": "Johanna Flower most recently served as Chief Marketing Officer of CrowdStrike. She currently serves on the board of directors of CrowdStrike, Theta Lake (a cybersecurity software company), Seismic (an enablement and marketing content management software company), and Yellowbrick Data (a database company).",
+      "bio": "Johanna Flower most recently served as Chief Marketing Officer of CrowdStrike. She currently serves on the board of directors of CrowdStrike, Theta Lake (a cybersecurity software company), Seismic (an enablement and marketing content management software company), and Yellowbrick Data (a database company). Johanna holds a B.A. in Business Administration from Brighton University, United Kingdom.",
+      "prior_companies": [
+        "CrowdStrike"
+      ],
+      "education": [
+        "BA in Business Administration from Brighton University, United Kingdom"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/jflower/",
+      "image_url": "https://dam.freshworks.com/m/705707c809c95e21/webimage-Johanna_Modal_1000_1000.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "sameer-gandhi",
+      "name": "Sameer Gandhi",
+      "title": "Independent Director",
+      "role_tier": "Board of Directors",
+      "department": "Board & Governance",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "status": "Active",
+      "ai_summary": "Sameer Gandhi is a partner of Accel, a venture capital firm, where he focuses on consumer, software, and services companies. Sameer currently serves on the board of directors of CrowdStrike and several privately-held companies.",
+      "bio": "Sameer Gandhi is a partner of Accel, a venture capital firm, where he focuses on consumer, software, and services companies. Sameer currently serves on the board of directors of CrowdStrike and several privately-held companies. He holds a B.S. in electrical engineering and an M.S. in electrical engineering and computer science from the Massachusetts Institute of Technology and an M.B.A. from the Stanford Graduate School of Business.",
+      "prior_companies": [
+        "CrowdStrike",
+        "Accel"
+      ],
+      "education": [
+        "BS in electrical engineering and an MS in electrical engineering and computer science from the Massachusetts Institute of Technology",
+        "MBA from the Stanford Graduate School of Business"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/skgandhi/",
+      "image_url": "https://dam.freshworks.com/m/2c979d518a8c8e4a/webimage-Sameer_Modal_1000_1000.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "randy-gottfried",
+      "name": "Randy Gottfried",
+      "title": "Independent Director",
+      "role_tier": "Board of Directors",
+      "department": "Board & Governance",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "status": "Active",
+      "ai_summary": "Randy Gottfried previously served as Chief Financial Officer of AppDynamics, Inc., an application performance management and IT operations analytics company. Randy also serves on the board of directors of Attentive Mobile, a marketing technology company.",
+      "bio": "Randy Gottfried previously served as Chief Financial Officer of AppDynamics, Inc., an application performance management and IT operations analytics company. Randy also serves on the board of directors of Attentive Mobile, a marketing technology company. He holds a B.B.A. in Accounting from the University of Michigan and an M.B.A. in Strategy and Marketing from Northwestern University's Kellogg School of Management.",
+      "prior_companies": [
+        "AppDynamics"
+      ],
+      "education": [
+        "BA in Accounting from the University of Michigan",
+        "MBA in Strategy and Marketing from Northwestern University's Kellogg School of Management"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/randy-gottfried-06784/",
+      "image_url": "https://dam.freshworks.com/m/233fcc22448e57c0/webimage-Randy-Gottfried.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "barry-padgett",
+      "name": "Barry Padgett",
+      "title": "Independent Director",
+      "role_tier": "Board of Directors",
+      "department": "Board & Governance",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "status": "Active",
+      "ai_summary": "Barry Padgett is currently the president and chief operating officer of SentinelOne. He previously served as chief growth officer at SentinelOne and CEO of Amperity, a data unification business.",
+      "bio": "Barry Padgett is currently the president and chief operating officer of SentinelOne. He previously served as chief growth officer at SentinelOne and CEO of Amperity, a data unification business. He also served as the Chief Revenue Officer of Stripe and as President of SAP. He holds a B.S. in Applied Mathematics from Union College, an M.B.A. from the University of New South Wales, and an M.S. in Software Engineering from the University of Oxford.",
+      "prior_companies": [
+        "SentinelOne",
+        "Amperity",
+        "SAP"
+      ],
+      "education": [
+        "BS in Applied Mathematics from Union College, an MBA from the University of New South Wales, and an MS in Software Engineering from the University of Oxford"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/barrypadgett/",
+      "image_url": "https://dam.freshworks.com/m/1c2d102be35abf17/webimage-Barry_Modal_1000_1000.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "frank-pelzer",
+      "name": "Frank Pelzer",
+      "title": "Independent Director",
+      "role_tier": "Board of Directors",
+      "department": "Board & Governance",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "status": "Active",
+      "ai_summary": "Frank Pelzer is currently the COO of Spotnana, a travel technology and infrastructure services company. He previously served as the president and chief operating officer of the Cloud Business Group at SAP.",
+      "bio": "Frank Pelzer is currently the COO of Spotnana, a travel technology and infrastructure services company. He previously served as the president and chief operating officer of the Cloud Business Group at SAP. Frank previously served on the board of directors of Duck Creek Technologies and Benefitfocus. He has a B.A. from Dartmouth College and an M.B.A. from the Tuck School of Business at Dartmouth College.",
+      "prior_companies": [
+        "SAP",
+        "Spotnana"
+      ],
+      "education": [
+        "BA from Dartmouth College",
+        "MBA from the Tuck School of Business at Dartmouth College"
+      ],
+      "linkedin_url": null,
+      "image_url": "https://dam.freshworks.com/m/33a63ba08b74936f/webimage-Frank_Modal_1000_1000.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "jennifer-taylor",
+      "name": "Jennifer Taylor",
+      "title": "Independent Director",
+      "role_tier": "Board of Directors",
+      "department": "Board & Governance",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "status": "Active",
+      "ai_summary": "Jennifer Taylor is currently the CEO of Mixpanel. Prior to Mixpanel, she served as the president of Plaid, a financial technology company, VP of products at Cloudflare, VP of product management for Data.com and Search at Salesforce.",
+      "bio": "Jennifer Taylor is currently the CEO of Mixpanel. Prior to Mixpanel, she served as the president of Plaid, a financial technology company, VP of products at Cloudflare, VP of product management for Data.com and Search at Salesforce. Jennifer holds a B.A. in public policy from Brown University and an M.B.A. from Harvard Business School.",
+      "prior_companies": [
+        "Mixpanel",
+        "Plaid",
+        "Cloudflare",
+        "Salesforce"
+      ],
+      "education": [
+        "BA in public policy from Brown University",
+        "MBA from Harvard Business School"
+      ],
+      "linkedin_url": "https://www.linkedin.com/in/talkwjt/",
+      "image_url": "https://dam.freshworks.com/m/1bd79e8e04398f2f/webimage-Jennifer_Modal_1000_1000.jpg",
+      "source_url": "https://www.freshworks.com/company/leadership/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "girish-mathrubootham",
+      "name": "Girish Mathrubootham",
+      "title": "Co-Founder & Former Executive Chairman (CEO 2010\u20132024)",
+      "role_tier": "Founder",
+      "department": "Executive Office",
+      "is_founder": true,
+      "is_c_suite": false,
+      "is_board_member": false,
+      "status": "Former / Historical",
+      "ai_summary": "Co-founded Freshworks (originally Freshdesk) in 2010 in Chennai, India, after working at Zoho. Led the company as CEO through its 2021 Nasdaq IPO ($1.03B raised) and transitioned to Executive Chairman in May 2024.",
+      "bio": "Co-founded Freshworks (originally Freshdesk) in 2010 in Chennai, India, after working at Zoho. Led the company as CEO through its 2021 Nasdaq IPO ($1.03B raised) and transitioned to Executive Chairman in May 2024.",
+      "prior_companies": [
+        "Zoho"
+      ],
+      "education": [],
+      "linkedin_url": null,
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "shan-krishnasamy",
+      "name": "Shan Krishnasamy",
+      "title": "Co-Founder (2010)",
+      "role_tier": "Founder",
+      "department": "Executive Office",
+      "is_founder": true,
+      "is_c_suite": false,
+      "is_board_member": false,
+      "status": "Former / Historical",
+      "ai_summary": "Co-founded Freshworks (originally Freshdesk) in 2010 in Chennai, India alongside Girish Mathrubootham after previously working at Zoho.",
+      "bio": "Co-founded Freshworks (originally Freshdesk) in 2010 in Chennai, India alongside Girish Mathrubootham after previously working at Zoho.",
+      "prior_companies": [
+        "Zoho"
+      ],
+      "education": [],
+      "linkedin_url": null,
+      "image_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    }
+  ],
+  "locations": [
+    {
+      "id": "san-mateo",
+      "office_name": "HQ: San Mateo, CA",
+      "city": "San Mateo",
+      "country": "United States",
+      "region": "Americas",
+      "is_hq": true,
+      "address": "2950 S. Delaware Street, Suite 201, San Mateo, CA 94403",
+      "phone": "+1 855 747 6767",
+      "latitude": 37.563,
+      "longitude": -122.3255,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "denver",
+      "office_name": "Denver, CO",
+      "city": "Denver",
+      "country": "United States",
+      "region": "Americas",
+      "is_hq": false,
+      "address": "1200 17th St, Suite 25-00, Denver, CO 80202",
+      "phone": "+1 855 747 6767",
+      "latitude": 39.7392,
+      "longitude": -104.9903,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "bellevue",
+      "office_name": "Bellevue, WA",
+      "city": "Bellevue",
+      "country": "United States",
+      "region": "Americas",
+      "is_hq": false,
+      "address": "10900 NE 8th St., Suite 600, Bellevue, WA 98004",
+      "phone": null,
+      "latitude": 47.6101,
+      "longitude": -122.2015,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "boston",
+      "office_name": "Boston, MA",
+      "city": "Boston",
+      "country": "United States",
+      "region": "Americas",
+      "is_hq": false,
+      "address": "1 Federal St., Floor 22, Suite C, Boston, MA 02110",
+      "phone": null,
+      "latitude": 42.3601,
+      "longitude": -71.0589,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "chennai",
+      "office_name": "Chennai, India",
+      "city": "Chennai",
+      "country": "India",
+      "region": "APAC",
+      "is_hq": false,
+      "address": "Global Infocity, Block B, 40 MGR Road, Chennai 600 096",
+      "phone": "+91 44 6667 8040",
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "bangalore",
+      "office_name": "Bangalore, India",
+      "city": "Bangalore",
+      "country": "India",
+      "region": "APAC",
+      "is_hq": false,
+      "address": "Campus 32, 5th floor, RMZ EcoWorld, Sarjapur,, Marathahalli Outer Ring Road,, Bhoganahalli Village,, Varthur Hobli, Bengaluru East Taluk,, Bengaluru \u2014 560103",
+      "phone": "+91 44 6667 8040",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "hyderabad",
+      "office_name": "Hyderabad, India",
+      "city": "Hyderabad",
+      "country": "India",
+      "region": "APAC",
+      "is_hq": false,
+      "address": "Sky Two, Wing A | 13th Floor,, Prestige Sky Tech, ISB Road,, Nanakramguda, Hyderabad, Telangana 500032",
+      "phone": "+91 44 6667 8072",
+      "latitude": 17.385,
+      "longitude": 78.4867,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "paris",
+      "office_name": "Paris, France",
+      "city": "Paris",
+      "country": "France",
+      "region": "EMEA",
+      "is_hq": false,
+      "address": "Freshworks SAS, 32 Avenue de l'Op\u00e9ra, 2nd Floor, 75002 Paris, France",
+      "phone": null,
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "utrecht",
+      "office_name": "Utrecht, Netherlands",
+      "city": "Utrecht",
+      "country": "Netherlands",
+      "region": "EMEA",
+      "is_hq": false,
+      "address": "Stationsplein 32, 3511 ED Utrecht",
+      "phone": "+31 85 001 3362",
+      "latitude": 52.0907,
+      "longitude": 5.1214,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "london",
+      "office_name": "London, UK",
+      "city": "London",
+      "country": "UK",
+      "region": "EMEA",
+      "is_hq": false,
+      "address": "79 Hatton Garden, London EC1N 8JS",
+      "phone": "+44 8081 698 824",
+      "latitude": 51.5072,
+      "longitude": -0.1276,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "berlin",
+      "office_name": "Berlin, Germany",
+      "city": "Berlin",
+      "country": "Germany",
+      "region": "EMEA",
+      "is_hq": false,
+      "address": "Neue Gr\u00fcnstra\u00dfe 17, 10179 Berlin",
+      "phone": "+49 305 884 9246",
+      "latitude": 52.52,
+      "longitude": 13.405,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    },
+    {
+      "id": "sydney",
+      "office_name": "Sydney, Australia",
+      "city": "Sydney",
+      "country": "Australia",
+      "region": "APAC",
+      "is_hq": false,
+      "address": "135 King St, Suite 2126,, Sydney NSW 2000, Australia",
+      "phone": "+61 1800 861 302",
+      "latitude": -33.8688,
+      "longitude": 151.2093,
+      "source_url": "https://www.freshworks.com/contact-us/"
+    }
+  ],
+  "products": [
+    {
+      "id": "freshdesk-omni",
+      "name": "Freshdesk Omni",
+      "category": "Customer Service",
+      "category_code": "CX",
+      "description": "All-in one, omnichannel solution supercharged with generative AI.",
+      "url": "https://www.freshworks.com/freshdesk/omni/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshdesk",
+      "name": "Freshdesk",
+      "category": "Customer Service",
+      "category_code": "CX",
+      "description": "Advanced ticketing support across web, email and social.",
+      "url": "https://www.freshworks.com/freshdesk/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshcaller",
+      "name": "Freshcaller",
+      "category": "Customer Service",
+      "category_code": "CX",
+      "description": "Easy, intuitive solution for exceptional voice service.",
+      "url": "https://www.freshworks.com/freshcaller-cloud-pbx/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshchat",
+      "name": "Freshchat",
+      "category": "Customer Service",
+      "category_code": "CX",
+      "description": "Conversational support and self-service across digital channels.",
+      "url": "https://www.freshworks.com/live-chat-software/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshservice",
+      "name": "Freshservice",
+      "category": "IT and Employee Service",
+      "category_code": "EX",
+      "description": "Service, operations, and assets unified.",
+      "url": "https://www.freshworks.com/freshservice/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshservice-for-business-teams",
+      "name": "Freshservice For Business Teams",
+      "category": "IT and Employee Service",
+      "category_code": "EX",
+      "description": "Simplify service delivery for business teams, no ITSM implementation needed.",
+      "url": "https://www.freshworks.com/freshservice/business-teams/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshservice-for-it-asset-management",
+      "name": "Freshservice for IT Asset Management",
+      "category": "IT and Employee Service",
+      "category_code": "EX",
+      "description": "Discover, track, and manage every IT asset in one place.",
+      "url": "https://www.freshworks.com/freshservice/itam/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshservice-for-msps",
+      "name": "Freshservice for MSPs",
+      "category": "IT and Employee Service",
+      "category_code": "EX",
+      "description": "Simple, secure, tailored IT service desk solution for MSPs.",
+      "url": "https://www.freshworks.com/freshservice/msp/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshsales",
+      "name": "Freshsales",
+      "category": "CRM",
+      "category_code": "CRM",
+      "description": "Sell smarter and close faster with the AI-powered sales CRM.",
+      "url": "https://www.freshworks.com/crm/sales/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshsales-suite",
+      "name": "Freshsales Suite",
+      "category": "CRM",
+      "category_code": "CRM",
+      "description": "Unite sales and marketing to drive productivity with integrated AI.",
+      "url": "https://www.freshworks.com/crm/suite/",
+      "source_url": "https://www.freshworks.com/products/"
+    },
+    {
+      "id": "freshmarketer",
+      "name": "Freshmarketer",
+      "category": "CRM",
+      "category_code": "CRM",
+      "description": "Purpose-built marketing CRM for e-commerce.",
+      "url": "https://www.freshworks.com/crm/marketing/",
+      "source_url": "https://www.freshworks.com/products/"
+    }
+  ],
+  "network_entities": [
+    {
+      "id": "accel",
+      "name": "Accel",
+      "entity_type": "Investor",
+      "relationship_detail": "Lead Venture Capital Investor (Board seat: Sameer Gandhi)",
+      "year_or_stage": "Pre-IPO",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "capitalg",
+      "name": "CapitalG",
+      "entity_type": "Investor",
+      "relationship_detail": "Growth Equity Investor (Alphabet / Google fund)",
+      "year_or_stage": "Pre-IPO",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "tiger-global-management",
+      "name": "Tiger Global Management",
+      "entity_type": "Investor",
+      "relationship_detail": "Institutional Venture Investor",
+      "year_or_stage": "Pre-IPO",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "sequoia-capital",
+      "name": "Sequoia Capital",
+      "entity_type": "Investor",
+      "relationship_detail": "Venture Capital Investor",
+      "year_or_stage": "Pre-IPO",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "firehydrant",
+      "name": "FireHydrant",
+      "entity_type": "Acquisition",
+      "relationship_detail": "AI-powered incident management platform acquired to expand ITSM",
+      "year_or_stage": "Jan 2026",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "device42",
+      "name": "Device42",
+      "entity_type": "Acquisition",
+      "relationship_detail": "IT asset & discovery management firm acquired for $230M",
+      "year_or_stage": "May 2024",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "1click-io",
+      "name": "1CLICK.io",
+      "entity_type": "Acquisition",
+      "relationship_detail": "Video & co-browsing support technology acquisition",
+      "year_or_stage": "2015",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "konotor",
+      "name": "Konotor",
+      "entity_type": "Acquisition",
+      "relationship_detail": "Mobile-first in-app customer support acquisition",
+      "year_or_stage": "2015",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "frilp",
+      "name": "Frilp",
+      "entity_type": "Acquisition",
+      "relationship_detail": "Social recommendation engine acquisition",
+      "year_or_stage": "2015",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+      "provenance": "VERIFIED_WIKIPEDIA"
+    },
+    {
+      "id": "flycast",
+      "name": "Flycast",
+      "entity_type": "Strategic Partner",
+      "relationship_detail": "Featured Global Channel / Technology Partner",
+      "year_or_stage": "Active Partner",
+      "source_url": "https://www.freshworks.com/company/partners/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "fresh-tech-africa",
+      "name": "Fresh Tech Africa",
+      "entity_type": "Strategic Partner",
+      "relationship_detail": "Featured Global Channel / Technology Partner",
+      "year_or_stage": "Active Partner",
+      "source_url": "https://www.freshworks.com/company/partners/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "climb",
+      "name": "Climb",
+      "entity_type": "Strategic Partner",
+      "relationship_detail": "Featured Global Channel / Technology Partner",
+      "year_or_stage": "Active Partner",
+      "source_url": "https://www.freshworks.com/company/partners/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "populos",
+      "name": "Populos",
+      "entity_type": "Strategic Partner",
+      "relationship_detail": "Featured Global Channel / Technology Partner",
+      "year_or_stage": "Active Partner",
+      "source_url": "https://www.freshworks.com/company/partners/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "gorilla",
+      "name": "Gorilla",
+      "entity_type": "Strategic Partner",
+      "relationship_detail": "Featured Global Channel / Technology Partner",
+      "year_or_stage": "Active Partner",
+      "source_url": "https://www.freshworks.com/company/partners/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "performio",
+      "name": "Performio",
+      "entity_type": "Strategic Partner",
+      "relationship_detail": "Featured Global Channel / Technology Partner",
+      "year_or_stage": "Active Partner",
+      "source_url": "https://www.freshworks.com/company/partners/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "redington",
+      "name": "Redington",
+      "entity_type": "Strategic Partner",
+      "relationship_detail": "Featured Global Channel / Technology Partner",
+      "year_or_stage": "Active Partner",
+      "source_url": "https://www.freshworks.com/company/partners/",
+      "provenance": "REPORTED_OFFICIAL"
+    },
+    {
+      "id": "tdsynnex",
+      "name": "TDSynnex",
+      "entity_type": "Strategic Partner",
+      "relationship_detail": "Featured Global Channel / Technology Partner",
+      "year_or_stage": "Active Partner",
+      "source_url": "https://www.freshworks.com/company/partners/",
+      "provenance": "REPORTED_OFFICIAL"
+    }
+  ],
+  "network_edges": [
+    {
+      "source": "Accel",
+      "target": "Freshworks Inc.",
+      "relation": "Invested in"
+    },
+    {
+      "source": "CapitalG",
+      "target": "Freshworks Inc.",
+      "relation": "Invested in"
+    },
+    {
+      "source": "Tiger Global Management",
+      "target": "Freshworks Inc.",
+      "relation": "Invested in"
+    },
+    {
+      "source": "Sequoia Capital",
+      "target": "Freshworks Inc.",
+      "relation": "Invested in"
+    },
+    {
+      "source": "Freshworks Inc.",
+      "target": "FireHydrant",
+      "relation": "Acquired (Jan 2026)"
+    },
+    {
+      "source": "Freshworks Inc.",
+      "target": "Device42",
+      "relation": "Acquired (May 2024)"
+    },
+    {
+      "source": "Freshworks Inc.",
+      "target": "1CLICK.io",
+      "relation": "Acquired (2015)"
+    },
+    {
+      "source": "Freshworks Inc.",
+      "target": "Konotor",
+      "relation": "Acquired (2015)"
+    },
+    {
+      "source": "Freshworks Inc.",
+      "target": "Frilp",
+      "relation": "Acquired (2015)"
+    },
+    {
+      "source": "Flycast",
+      "target": "Freshworks Inc.",
+      "relation": "Channel / Tech Partner"
+    },
+    {
+      "source": "Fresh Tech Africa",
+      "target": "Freshworks Inc.",
+      "relation": "Channel / Tech Partner"
+    },
+    {
+      "source": "Climb",
+      "target": "Freshworks Inc.",
+      "relation": "Channel / Tech Partner"
+    },
+    {
+      "source": "Populos",
+      "target": "Freshworks Inc.",
+      "relation": "Channel / Tech Partner"
+    },
+    {
+      "source": "Gorilla",
+      "target": "Freshworks Inc.",
+      "relation": "Channel / Tech Partner"
+    },
+    {
+      "source": "Performio",
+      "target": "Freshworks Inc.",
+      "relation": "Channel / Tech Partner"
+    },
+    {
+      "source": "Redington",
+      "target": "Freshworks Inc.",
+      "relation": "Channel / Tech Partner"
+    },
+    {
+      "source": "TDSynnex",
+      "target": "Freshworks Inc.",
+      "relation": "Channel / Tech Partner"
+    },
+    {
+      "source": "Girish Mathrubootham",
+      "target": "Freshworks Inc.",
+      "relation": "Co-Founded (2010)"
+    },
+    {
+      "source": "Shan Krishnasamy",
+      "target": "Freshworks Inc.",
+      "relation": "Co-Founded (2010)"
+    },
+    {
+      "source": "Dennis Woodside",
+      "target": "Freshworks Inc.",
+      "relation": "CEO & President"
+    },
+    {
+      "source": "Sameer Gandhi",
+      "target": "Accel",
+      "relation": "Partner"
+    },
+    {
+      "source": "Sameer Gandhi",
+      "target": "Freshworks Inc.",
+      "relation": "Independent Board Director"
+    }
+  ],
+  "audit": {
+    "raw_executive_records": 19,
+    "deduplicated_executive_records": 18,
+    "duplicates_removed": 1,
+    "ai_mode": "Deterministic NLP Pipeline + Pydantic Validation (Gemini-ready)",
+    "completeness_score_pct": 84.8,
+    "missing_findings": [
+      {
+        "entity_type": "Executive / Leadership",
+        "record_name": "Frank Pelzer",
+        "missing_field": "linkedin_url",
+        "severity": "Warning",
+        "note": "LinkedIn link omitted on official bio modal or Wikipedia"
+      },
+      {
+        "entity_type": "Executive / Leadership",
+        "record_name": "Girish Mathrubootham",
+        "missing_field": "linkedin_url",
+        "severity": "Warning",
+        "note": "LinkedIn link omitted on official bio modal or Wikipedia"
+      },
+      {
+        "entity_type": "Executive / Leadership",
+        "record_name": "Girish Mathrubootham",
+        "missing_field": "image_url",
+        "severity": "Info",
+        "note": "Headshot URL not present in official card payload"
+      },
+      {
+        "entity_type": "Executive / Leadership",
+        "record_name": "Girish Mathrubootham",
+        "missing_field": "education",
+        "severity": "Info",
+        "note": "Academic credentials not explicitly stated in public bio"
+      },
+      {
+        "entity_type": "Executive / Leadership",
+        "record_name": "Shan Krishnasamy",
+        "missing_field": "linkedin_url",
+        "severity": "Warning",
+        "note": "LinkedIn link omitted on official bio modal or Wikipedia"
+      },
+      {
+        "entity_type": "Executive / Leadership",
+        "record_name": "Shan Krishnasamy",
+        "missing_field": "image_url",
+        "severity": "Info",
+        "note": "Headshot URL not present in official card payload"
+      },
+      {
+        "entity_type": "Executive / Leadership",
+        "record_name": "Shan Krishnasamy",
+        "missing_field": "education",
+        "severity": "Info",
+        "note": "Academic credentials not explicitly stated in public bio"
+      },
+      {
+        "entity_type": "Office Location",
+        "record_name": "Bellevue, WA",
+        "missing_field": "phone",
+        "severity": "Info",
+        "note": "Direct regional phone number not published on official contact card"
+      },
+      {
+        "entity_type": "Office Location",
+        "record_name": "Boston, MA",
+        "missing_field": "phone",
+        "severity": "Info",
+        "note": "Direct regional phone number not published on official contact card"
+      },
+      {
+        "entity_type": "Office Location",
+        "record_name": "Paris, France",
+        "missing_field": "phone",
+        "severity": "Info",
+        "note": "Direct regional phone number not published on official contact card"
+      }
+    ],
+    "source_manifest": [
+      {
+        "file": "freshworks_about.html",
+        "url": "https://www.freshworks.com/company/about/",
+        "source_type": "official_html",
+        "status": 200,
+        "bytes": 366834,
+        "elapsed_ms": 124.5,
+        "ok": true
+      },
+      {
+        "file": "freshworks_leadership.html",
+        "url": "https://www.freshworks.com/company/leadership/",
+        "source_type": "official_html",
+        "status": 200,
+        "bytes": 484224,
+        "elapsed_ms": 87.8,
+        "ok": true
+      },
+      {
+        "file": "freshworks_contact.html",
+        "url": "https://www.freshworks.com/contact-us/",
+        "source_type": "official_html",
+        "status": 200,
+        "bytes": 340687,
+        "elapsed_ms": 165.0,
+        "ok": true
+      },
+      {
+        "file": "freshworks_products.html",
+        "url": "https://www.freshworks.com/products/",
+        "source_type": "official_html",
+        "status": 200,
+        "bytes": 650624,
+        "elapsed_ms": 139.6,
+        "ok": true
+      },
+      {
+        "file": "freshworks_partners.html",
+        "url": "https://www.freshworks.com/company/partners/",
+        "source_type": "official_html",
+        "status": 200,
+        "bytes": 417275,
+        "elapsed_ms": 290.5,
+        "ok": true
+      },
+      {
+        "file": "freshworks_newsroom.html",
+        "url": "https://www.freshworks.com/company/newsroom/",
+        "source_type": "official_html",
+        "status": 200,
+        "bytes": 1031948,
+        "elapsed_ms": 185.8,
+        "ok": true
+      },
+      {
+        "file": "wikipedia_summary.json",
+        "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Freshworks",
+        "source_type": "public_api",
+        "status": 200,
+        "bytes": 2093,
+        "elapsed_ms": 153.2,
+        "ok": true
+      },
+      {
+        "file": "wikipedia_parse.json",
+        "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text|links|externallinks",
+        "source_type": "public_api",
+        "status": 200,
+        "bytes": 63862,
+        "elapsed_ms": 922.2,
+        "ok": true
+      },
+      {
+        "file": "wikidata_entity.json",
+        "url": "https://www.wikidata.org/wiki/Special:EntityData/Q117782453.json",
+        "source_type": "public_api",
+        "status": 200,
+        "bytes": 2545,
+        "elapsed_ms": 428.7,
+        "ok": true
+      },
+      {
+        "file": "sec_edgar_frsh.json",
+        "url": "https://data.sec.gov/submissions/CIK0001544522.json",
+        "source_type": "sec_edgar_api",
+        "status": 200,
+        "bytes": 148944,
+        "elapsed_ms": 379.4,
+        "ok": true
+      }
+    ]
+  }
+}

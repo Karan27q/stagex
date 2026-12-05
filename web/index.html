@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Freshworks Inc. — Company &amp; Executive Intelligence Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+    <!-- Top Sticky Navigation -->
+    <header class="sticky top-0 z-40 border-b border-slate-800/90 bg-[#060a12]/90 backdrop-blur-md">
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+        <a href="#overview" class="flex items-center gap-3">
+          <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500 to-blue-600 font-mono text-sm font-black text-white shadow-lg shadow-cyan-500/20">
+            FW
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-sm font-bold tracking-tight text-white">Freshworks Intelligence</span>
+              <span class="rounded-full border border-emerald-500/40 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-semibold text-emerald-300">
+                NASDAQ: FRSH
+              </span>
+            </div>
+            <p class="text-[11px] text-slate-400">Automated Public Intelligence &amp; Executive Platform</p>
+          </div>
+        </a>
+
+        <nav class="hidden items-center gap-1.5 lg:flex" aria-label="Primary Navigation">
+          <a href="#overview" class="nav-pill active rounded-lg border border-transparent px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:text-white">Overview</a>
+          <a href="#products" class="nav-pill rounded-lg border border-transparent px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:text-white">Products</a>
+          <a href="#leadership" class="nav-pill rounded-lg border border-transparent px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:text-white">Leadership</a>
+          <a href="#network" class="nav-pill rounded-lg border border-transparent px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:text-white">Network</a>
+          <a href="#analytics" class="nav-pill rounded-lg border border-transparent px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:text-white">Analytics</a>
+          <a href="#locations" class="nav-pill rounded-lg border border-transparent px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:text-white">Locations</a>
+          <a href="#audit" class="nav-pill rounded-lg border border-transparent px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:text-white">AI &amp; Data Audit</a>
+        </nav>
+
+        <div class="relative w-full sm:w-64">
+          <i data-lucide="search" class="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400"></i>
+          <input
+            id="globalSearch"
+            type="search"
+            placeholder="Search people, products, offices..."
+            class="w-full rounded-lg border border-slate-700/80 bg-slate-900/90 py-1.5 pl-9 pr-3 text-xs text-slate-100 placeholder-slate-400 focus:border-cyan-400 focus:outline-none"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-7xl space-y-14 px-4 py-8 sm:px-6">
+      <!-- SECTION 1: COMPANY OVERVIEW -->
+      <section id="overview" class="space-y-6">
+        <div class="glass-card rounded-2xl p-6 sm:p-8">
+          <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-start">
+            <div class="space-y-4 lg:max-w-3xl">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="rounded-md border border-cyan-500/30 bg-cyan-500/10 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-cyan-300">
+                  VERIFIED CORPORATE PROFILE
+                </span>
+                <span id="cikBadge" class="rounded-md border border-slate-700 bg-slate-900 px-2.5 py-0.5 font-mono text-[11px] text-slate-300">
+                  SEC CIK: Loading...
+                </span>
+                <span class="rounded-md border border-purple-500/30 bg-purple-500/10 px-2.5 py-0.5 font-mono text-[11px] text-purple-300">
+                  FOUNDED 2010 · CHENNAI → SAN MATEO
+                </span>
+              </div>
+              <h1 id="companyTitle" class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+                Freshworks Inc.
+              </h1>
+              <p id="companySummary" class="text-sm leading-relaxed text-slate-300 sm:text-base"></p>
+              <div id="socialLinks" class="flex flex-wrap items-center gap-2.5 pt-1"></div>
+            </div>
+
+            <!-- Right Identity Panel -->
+            <div class="w-full rounded-xl border border-slate-800 bg-slate-950/80 p-4 lg:w-80">
+              <div class="mb-3 flex items-center justify-between">
+                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-slate-400">Corporate Identifiers</span>
+                <span class="rounded bg-emerald-500/15 px-1.5 py-0.5 font-mono text-[10px] text-emerald-300">REPORTED</span>
+              </div>
+              <dl id="identityGrid" class="space-y-2.5 text-xs"></dl>
+            </div>
+          </div>
+
+          <!-- KPI Cards -->
+          <div id="kpiStrip" class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6"></div>
+        </div>
+
+        <!-- 5-Step Enterprise Value Architecture + SEC Filings -->
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <div class="glass-card rounded-2xl p-6 lg:col-span-8">
+            <div class="mb-4 flex items-center justify-between">
+              <div>
+                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-cyan-400">Operating &amp; Commercial Blueprint</span>
+                <h2 class="text-lg font-bold text-white">How Freshworks Delivers Enterprise Value</h2>
+              </div>
+            </div>
+            <div id="valueChain" class="grid grid-cols-1 gap-3 sm:grid-cols-5"></div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6 lg:col-span-4">
+            <div class="mb-3 flex items-center justify-between">
+              <div>
+                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-purple-400">SEC EDGAR API</span>
+                <h2 class="text-lg font-bold text-white">Recent Public Filings</h2>
+              </div>
+              <span class="rounded bg-slate-800 px-2 py-0.5 font-mono text-[10px] text-slate-300">FRSH</span>
+            </div>
+            <div id="secFilingsList" class="space-y-2 text-xs"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: PRODUCTS & SERVICES -->
+      <section id="products" class="space-y-4">
+        <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+          <div>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-cyan-400">Product Portfolio</span>
+            <h2 class="text-2xl font-bold text-white">Products &amp; Business Domains</h2>
+          </div>
+          <div id="productFilterPills" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div id="productsGrid" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <!-- SECTION 3: LEADERSHIP & EXECUTIVE INTELLIGENCE -->
+      <section id="leadership" class="space-y-6">
+        <div class="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+          <div>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-cyan-400">Executive &amp; Governance Intelligence</span>
+            <h2 class="text-2xl font-bold text-white">Leadership Team, Founders &amp; Board</h2>
+            <p class="mt-1 text-xs text-slate-400">Click any leader card to inspect full scraped biography, AI summary, prior companies, education, and verified profile links.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div id="leaderTierPills" class="flex flex-wrap gap-1.5"></div>
+            <select id="deptFilter" class="rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs text-slate-200 focus:border-cyan-400 focus:outline-none">
+              <option value="ALL">All Departments</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 2-Tier Hierarchy Overview -->
+        <div class="glass-card rounded-2xl p-5">
+          <div class="mb-3 flex items-center justify-between">
+            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-slate-400">2-Tier Governance &amp; Operating Command Hierarchy</span>
+            <span class="font-mono text-[11px] text-emerald-400">DEDUPLICATED &amp; SOURCE-LINKED</span>
+          </div>
+          <div id="hierarchyTree" class="space-y-4"></div>
+        </div>
+
+        <!-- Executive Cards Grid -->
+        <div id="leadersGrid" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+
+      <!-- SECTION 4: COMPANY NETWORK -->
+      <section id="network" class="space-y-6">
+        <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+          <div>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-purple-400">Corporate Ecosystem &amp; Relationships</span>
+            <h2 class="text-2xl font-bold text-white">Company Network: Investors, Acquisitions &amp; Partners</h2>
+          </div>
+          <div id="networkFilterPills" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <div class="glass-card rounded-2xl p-4 lg:col-span-7">
+            <div class="mb-2 flex items-center justify-between px-2">
+              <span class="font-mono text-xs font-semibold text-slate-300">Interactive Relationship Graph (Drag / Hover Nodes)</span>
+              <span class="text-[11px] text-slate-400">Cross-links include Board ↔ Investor seats</span>
+            </div>
+            <div id="networkGraphChart" class="h-[420px] w-full"></div>
+          </div>
+
+          <div class="space-y-4 lg:col-span-5">
+            <div id="partnerStatsGrid" class="grid grid-cols-2 gap-3"></div>
+            <div id="networkCardsList" class="max-h-[320px] space-y-2.5 overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: DATA VISUALIZATIONS -->
+      <section id="analytics" class="space-y-6">
+        <div>
+          <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-cyan-400">Interactive Analytics</span>
+          <h2 class="text-2xl font-bold text-white">Leadership, Talent Pedigree &amp; Geographic Visualizations</h2>
+        </div>
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <div class="glass-card rounded-2xl p-5">
+            <h3 class="mb-1 text-sm font-semibold text-white">Leadership Distribution by Functional Department</h3>
+            <p class="mb-3 text-xs text-slate-400">Deduplicated active executives, founders &amp; board directors (n=18)</p>
+            <div id="deptChart" class="h-72 w-full"></div>
+          </div>
+          <div class="glass-card rounded-2xl p-5">
+            <h3 class="mb-1 text-sm font-semibold text-white">Top Prior Companies Across Leadership &amp; Board</h3>
+            <p class="mb-3 text-xs text-slate-400">Extracted from verified executive biographies (AI/NLP entity match)</p>
+            <div id="priorCoChart" class="h-72 w-full"></div>
+          </div>
+          <div class="glass-card rounded-2xl p-5">
+            <h3 class="mb-1 text-sm font-semibold text-white">Global Office Footprint by Region &amp; Country</h3>
+            <p class="mb-3 text-xs text-slate-400">12 official offices across Americas, APAC &amp; EMEA</p>
+            <div id="locationChart" class="h-72 w-full"></div>
+          </div>
+          <div class="glass-card rounded-2xl p-5">
+            <h3 class="mb-1 text-sm font-semibold text-white">Portfolio &amp; Ecosystem Composition</h3>
+            <p class="mb-3 text-xs text-slate-400">Products by domain (EX/CX/CRM) and documented corporate network ties</p>
+            <div id="portfolioChart" class="h-72 w-full"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: GLOBAL LOCATIONS INTERACTIVE MAP -->
+      <section id="locations" class="space-y-6">
+        <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+          <div>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-emerald-400">Global Presence</span>
+            <h2 class="text-2xl font-bold text-white">Global Office Map &amp; Hub Inspector</h2>
+          </div>
+          <div id="regionFilterPills" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <div class="glass-card rounded-2xl p-5 lg:col-span-8">
+            <div class="mb-2 flex items-center justify-between">
+              <span class="font-mono text-xs text-slate-300">Click any office pin to inspect address &amp; contact details</span>
+              <span class="font-mono text-[11px] text-cyan-400">★ HQ: San Mateo, CA · Founding Hub: Chennai</span>
+            </div>
+            <div class="relative overflow-hidden rounded-xl border border-slate-800 bg-[#050911] p-2">
+              <svg id="worldMapSvg" viewBox="0 0 960 420" class="h-auto w-full select-none">
+                <!-- Stylized continents -->
+                <g fill="#0f172a" stroke="#1e293b" stroke-width="1.2">
+                  <!-- North America -->
+                  <path d="M80,65 L255,55 L320,115 L290,185 L220,225 L175,205 L120,165 Z" />
+                  <!-- South America -->
+                  <path d="M235,245 L310,260 L340,335 L295,400 L260,385 L245,310 Z" />
+                  <!-- Europe -->
+                  <path d="M425,78 L545,70 L565,145 L495,165 L430,148 Z" />
+                  <!-- Africa -->
+                  <path d="M435,178 L540,178 L570,265 L520,355 L470,342 L442,250 Z" />
+                  <!-- Asia -->
+                  <path d="M560,72 L830,82 L860,185 L775,230 L725,215 L688,268 L655,212 L575,185 Z" />
+                  <!-- Australia -->
+                  <path d="M755,292 L860,292 L870,365 L765,370 Z" />
+                </g>
+                <!-- Great-circle style arc from Chennai founding hub to San Mateo HQ -->
+                <path d="M 155,145 Q 410,35 674,197" fill="none" stroke="#22d3ee" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-width="1.5" />
+                <g id="mapPinsLayer"></g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="space-y-4 lg:col-span-4">
+            <div id="officeInspector" class="glass-card rounded-2xl p-5"></div>
+            <div id="officeQuickList" class="glass-card max-h-60 space-y-1.5 overflow-y-auto rounded-2xl p-3"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: AI PIPELINE, DATA AUDIT & EXPORTS -->
+      <section id="audit" class="space-y-6">
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-amber-400">Tasks 2, 3 &amp; 4 Transparency</span>
+            <h2 class="text-2xl font-bold text-white">AI Processing, Data Provenance &amp; Missing-Field Audit</h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <a href="./data/company_intelligence.json" download class="inline-flex items-center gap-1.5 rounded-lg border border-cyan-500/40 bg-cyan-500/10 px-3 py-1.5 text-xs font-semibold text-cyan-300 hover:bg-cyan-500/20">
+              <i data-lucide="download" class="h-3.5 w-3.5"></i> JSON Dataset
+            </a>
+            <a href="./data/executives.csv" download class="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:border-slate-500">
+              <i data-lucide="file-spreadsheet" class="h-3.5 w-3.5"></i> Executives CSV
+            </a>
+            <a href="./data/locations.csv" download class="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:border-slate-500">
+              <i data-lucide="map-pin" class="h-3.5 w-3.5"></i> Locations CSV
+            </a>
+            <a href="./data/company_network.csv" download class="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:border-slate-500">
+              <i data-lucide="share-2" class="h-3.5 w-3.5"></i> Network CSV
+            </a>
+          </div>
+        </div>
+
+        <div id="auditSummaryCards" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <div class="glass-card rounded-2xl p-5 lg:col-span-6">
+            <h3 class="mb-3 text-sm font-semibold text-white">Automated Scrape &amp; Public API Manifest</h3>
+            <div id="sourceManifestTable" class="max-h-72 overflow-y-auto text-xs"></div>
+          </div>
+          <div class="glass-card rounded-2xl p-5 lg:col-span-6">
+            <h3 class="mb-3 text-sm font-semibold text-white">Detected Missing Fields (Zero Fabrication Policy)</h3>
+            <div id="missingFieldsTable" class="max-h-72 overflow-y-auto text-xs"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mt-16 border-t border-slate-800/80 bg-[#050810] py-8 text-center text-xs text-slate-400">
+      <div class="mx-auto max-w-7xl px-4">
+        Built for the <span class="font-semibold text-slate-200">Stage-X Space Data Analyst Practical Assessment</span> ·
+        All facts grounded in scraped Freshworks official pages, Wikipedia/Wikidata API, and SEC EDGAR (`CIK 0001544522`).
+      </div>
+    </footer>
+
+    <!-- Executive Deep-Dive Modal -->
+    <div id="execModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true">
+      <div class="glass-card relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl p-6 shadow-2xl">
+        <button id="closeModalBtn" class="absolute right-4 top-4 rounded-lg border border-slate-700 bg-slate-900 p-1.5 text-slate-400 hover:text-white" aria-label="Close modal">
+          <i data-lucide="x" class="h-4 w-4"></i>
+        </button>
+        <div id="execModalBody"></div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

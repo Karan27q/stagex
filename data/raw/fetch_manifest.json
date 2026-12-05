@@ -1,0 +1,96 @@
+{
+  "company": "Freshworks Inc.",
+  "fetched_at_utc": "2026-12-05T16:20:37.973594+00:00",
+  "sources": [
+    {
+      "file": "freshworks_about.html",
+      "url": "https://www.freshworks.com/company/about/",
+      "source_type": "official_html",
+      "status": 200,
+      "bytes": 366834,
+      "elapsed_ms": 124.5,
+      "ok": true
+    },
+    {
+      "file": "freshworks_leadership.html",
+      "url": "https://www.freshworks.com/company/leadership/",
+      "source_type": "official_html",
+      "status": 200,
+      "bytes": 484224,
+      "elapsed_ms": 87.8,
+      "ok": true
+    },
+    {
+      "file": "freshworks_contact.html",
+      "url": "https://www.freshworks.com/contact-us/",
+      "source_type": "official_html",
+      "status": 200,
+      "bytes": 340687,
+      "elapsed_ms": 165.0,
+      "ok": true
+    },
+    {
+      "file": "freshworks_products.html",
+      "url": "https://www.freshworks.com/products/",
+      "source_type": "official_html",
+      "status": 200,
+      "bytes": 650624,
+      "elapsed_ms": 139.6,
+      "ok": true
+    },
+    {
+      "file": "freshworks_partners.html",
+      "url": "https://www.freshworks.com/company/partners/",
+      "source_type": "official_html",
+      "status": 200,
+      "bytes": 417275,
+      "elapsed_ms": 290.5,
+      "ok": true
+    },
+    {
+      "file": "freshworks_newsroom.html",
+      "url": "https://www.freshworks.com/company/newsroom/",
+      "source_type": "official_html",
+      "status": 200,
+      "bytes": 1031948,
+      "elapsed_ms": 185.8,
+      "ok": true
+    },
+    {
+      "file": "wikipedia_summary.json",
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Freshworks",
+      "source_type": "public_api",
+      "status": 200,
+      "bytes": 2093,
+      "elapsed_ms": 153.2,
+      "ok": true
+    },
+    {
+      "file": "wikipedia_parse.json",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text|links|externallinks",
+      "source_type": "public_api",
+      "status": 200,
+      "bytes": 63862,
+      "elapsed_ms": 922.2,
+      "ok": true
+    },
+    {
+      "file": "wikidata_entity.json",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q117782453.json",
+      "source_type": "public_api",
+      "status": 200,
+      "bytes": 2545,
+      "elapsed_ms": 428.7,
+      "ok": true
+    },
+    {
+      "file": "sec_edgar_frsh.json",
+      "url": "https://data.sec.gov/submissions/CIK0001544522.json",
+      "source_type": "sec_edgar_api",
+      "status": 200,
+      "bytes": 148944,
+      "elapsed_ms": 379.4,
+      "ok": true
+    }
+  ]
+}

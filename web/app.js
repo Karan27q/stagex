@@ -43,10 +43,11 @@ function projectCoords(lat, lon) {
 }
 
 async function init() {
-  const res = await fetch("./data/company_intelligence.json");
+  const res = await fetch("./data/company_intelligence.json", { cache: "no-store" });
   if (!res.ok) throw new Error(`Failed to load dataset (${res.status})`);
   INTEL = await res.json();
 
+  renderLiveStatus();
   setupControls();
   renderOverview();
   renderProducts();
@@ -60,6 +61,35 @@ async function init() {
   window.addEventListener("resize", () => {
     Object.values(charts).forEach((ch) => ch && ch.resize());
   });
+}
+
+function formatUtcDate(isoStr) {
+  if (!isoStr) return "Unknown";
+  const d = new Date(isoStr);
+  if (Number.isNaN(d.getTime())) return isoStr;
+  return d.toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  }) + " UTC";
+}
+
+function renderLiveStatus() {
+  const badge = document.getElementById("liveSyncBadge");
+  const textEl = document.getElementById("liveSyncText");
+  if (!badge || !textEl) return;
+
+  const scraped = INTEL?.audit?.last_scraped_utc;
+  const updated = INTEL?.audit?.pipeline_updated_utc;
+  textEl.textContent = scraped ? `SYNCED ${formatUtcDate(scraped).toUpperCase()}` : "LIVE SYNC";
+  badge.title = [
+    scraped ? `Last live scrape: ${scraped}` : null,
+    updated ? `Pipeline built: ${updated}` : null,
+    "Auto-refreshed daily via GitHub Actions",
+  ]
+    .filter(Boolean)
+    .join(" · ");
 }
 
 function setupControls() {
@@ -770,8 +800,9 @@ function renderAudit() {
   const a = INTEL.audit;
   const okSources = (a.source_manifest || []).filter((s) => s.ok).length;
 
+  const scrapedLabel = a.last_scraped_utc ? formatUtcDate(a.last_scraped_utc) : "Official HTML + Wiki + SEC EDGAR";
   const summaryCards = [
-    { label: "Sources Collected", val: `${okSources}/${(a.source_manifest || []).length}`, sub: "Official HTML + Wiki + SEC EDGAR" },
+    { label: "Sources Collected", val: `${okSources}/${(a.source_manifest || []).length}`, sub: `Last scraped: ${scrapedLabel}` },
     { label: "Field Completeness", val: `${a.completeness_score_pct}%`, sub: `${a.missing_findings.length} transparent gaps flagged` },
     { label: "Deduplication", val: `${a.duplicates_removed} Merged`, sub: `${a.raw_executive_records} raw → ${a.deduplicated_executive_records} unique` },
     { label: "AI Processing Mode", val: "Grounded NLP", sub: a.ai_mode },

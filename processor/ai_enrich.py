@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -461,6 +462,8 @@ def enrich_all(interim_path: Path = INTERIM_PATH) -> dict[str, Any]:
         duplicates_removed=(len(raw_cards) + len(founders_wiki)) - len(executives),
         ai_mode=ai_mode,
         completeness_score_pct=completeness,
+        last_scraped_utc=manifest.get("fetched_at_utc"),
+        pipeline_updated_utc=datetime.now(timezone.utc).isoformat(),
         missing_findings=findings,
         source_manifest=manifest.get("sources", []),
     )

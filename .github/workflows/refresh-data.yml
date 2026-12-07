@@ -1,0 +1,58 @@
+name: Refresh Live Company Intelligence
+
+on:
+  schedule:
+    # Run daily at 06:00 UTC to fetch fresh public pages, Wikipedia, Wikidata & SEC EDGAR filings
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-intelligence:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Scrape live sources and rebuild intelligence dataset
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python run_pipeline.py --scrape
+
+      - name: Validate generated web dataset
+        run: |
+          python -c "
+          import json
+          from pathlib import Path
+          data = json.loads(Path('web/data/company_intelligence.json').read_text(encoding='utf-8'))
+          assert data['company']['ticker'] == 'FRSH', 'Unexpected ticker'
+          assert len(data['executives']) >= 10, 'Too few executives parsed'
+          assert len(data['locations']) >= 5, 'Too few locations parsed'
+          assert len(data['products']) >= 5, 'Too few products parsed'
+          assert data['audit'].get('last_scraped_utc'), 'Missing last_scraped_utc'
+          print('Validated live dataset:', len(data['executives']), 'executives,', len(data['locations']), 'locations')
+          "
+
+      - name: Commit and push refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ database/ web/data/
+          if git diff --staged --quiet; then
+            echo "No data changes detected."
+          else
+            git commit -m "chore: automated live scrape refresh"
+            git push
+          fi

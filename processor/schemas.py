@@ -105,5 +105,7 @@ class DataQualityAudit(BaseModel):
     duplicates_removed: int
     ai_mode: str
     completeness_score_pct: float
+    last_scraped_utc: Optional[str] = None
+    pipeline_updated_utc: Optional[str] = None
     missing_findings: list[AuditFinding] = Field(default_factory=list)
     source_manifest: list[dict] = Field(default_factory=list)

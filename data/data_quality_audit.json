@@ -4,6 +4,8 @@
   "duplicates_removed": 1,
   "ai_mode": "Deterministic NLP Pipeline + Pydantic Validation (Gemini-ready)",
   "completeness_score_pct": 84.8,
+  "last_scraped_utc": "2026-12-05T16:20:37.973594+00:00",
+  "pipeline_updated_utc": "2026-12-07T15:19:40.295434+00:00",
   "missing_findings": [
     {
       "entity_type": "Executive / Leadership",

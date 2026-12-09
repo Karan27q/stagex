@@ -1,14 +1,14 @@
 {
   "company": "Freshworks Inc.",
-  "fetched_at_utc": "2026-12-08T17:16:03.123455+00:00",
+  "fetched_at_utc": "2026-12-09T19:29:52.327150+00:00",
   "sources": [
     {
       "file": "freshworks_about.html",
       "url": "https://www.freshworks.com/company/about/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 366834,
-      "elapsed_ms": 84.6,
+      "bytes": 366806,
+      "elapsed_ms": 130.5,
       "ok": true
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://www.freshworks.com/company/leadership/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 484224,
-      "elapsed_ms": 97.9,
+      "bytes": 484194,
+      "elapsed_ms": 113.7,
       "ok": true
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://www.freshworks.com/contact-us/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 340687,
-      "elapsed_ms": 80.6,
+      "bytes": 341616,
+      "elapsed_ms": 124.2,
       "ok": true
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://www.freshworks.com/products/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 650624,
-      "elapsed_ms": 108.2,
+      "bytes": 651553,
+      "elapsed_ms": 134.3,
       "ok": true
     },
     {
@@ -44,7 +44,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 417275,
-      "elapsed_ms": 83.5,
+      "elapsed_ms": 161.6,
       "ok": true
     },
     {
@@ -53,7 +53,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 1031948,
-      "elapsed_ms": 118.5,
+      "elapsed_ms": 187.8,
       "ok": true
     },
     {
@@ -62,7 +62,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2093,
-      "elapsed_ms": 105.4,
+      "elapsed_ms": 198.6,
       "ok": true
     },
     {
@@ -70,8 +70,8 @@
       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text|links|externallinks",
       "source_type": "public_api",
       "status": 200,
-      "bytes": 63868,
-      "elapsed_ms": 140.0,
+      "bytes": 64068,
+      "elapsed_ms": 134.9,
       "ok": true
     },
     {
@@ -80,7 +80,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2545,
-      "elapsed_ms": 147.2,
+      "elapsed_ms": 181.8,
       "ok": true
     },
     {
@@ -89,7 +89,7 @@
       "source_type": "sec_edgar_api",
       "status": 200,
       "bytes": 148944,
-      "elapsed_ms": 130.0,
+      "elapsed_ms": 346.8,
       "ok": true
     }
   ]

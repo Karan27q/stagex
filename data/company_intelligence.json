@@ -1055,8 +1055,8 @@
     "duplicates_removed": 1,
     "ai_mode": "Deterministic NLP Pipeline + Pydantic Validation (Gemini-ready)",
     "completeness_score_pct": 84.8,
-    "last_scraped_utc": "2026-12-12T21:07:27.635430+00:00",
-    "pipeline_updated_utc": "2026-12-12T21:07:29.527797+00:00",
+    "last_scraped_utc": "2026-12-13T20:27:42.826385+00:00",
+    "pipeline_updated_utc": "2026-12-13T20:27:44.536202+00:00",
     "missing_findings": [
       {
         "entity_type": "Executive / Leadership",
@@ -1136,7 +1136,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 368790,
-        "elapsed_ms": 133.4,
+        "elapsed_ms": 139.4,
         "ok": true
       },
       {
@@ -1145,7 +1145,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 485611,
-        "elapsed_ms": 140.5,
+        "elapsed_ms": 144.6,
         "ok": true
       },
       {
@@ -1154,7 +1154,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 343003,
-        "elapsed_ms": 155.4,
+        "elapsed_ms": 138.3,
         "ok": true
       },
       {
@@ -1163,7 +1163,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 652916,
-        "elapsed_ms": 115.1,
+        "elapsed_ms": 52.5,
         "ok": true
       },
       {
@@ -1171,8 +1171,8 @@
         "url": "https://www.freshworks.com/company/partners/",
         "source_type": "official_html",
         "status": 200,
-        "bytes": 439673,
-        "elapsed_ms": 117.8,
+        "bytes": 439645,
+        "elapsed_ms": 154.7,
         "ok": true
       },
       {
@@ -1181,7 +1181,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 1033335,
-        "elapsed_ms": 109.0,
+        "elapsed_ms": 101.6,
         "ok": true
       },
       {
@@ -1190,7 +1190,7 @@
         "source_type": "public_api",
         "status": 200,
         "bytes": 2093,
-        "elapsed_ms": 99.2,
+        "elapsed_ms": 75.3,
         "ok": true
       },
       {
@@ -1198,8 +1198,8 @@
         "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text|links|externallinks",
         "source_type": "public_api",
         "status": 200,
-        "bytes": 72890,
-        "elapsed_ms": 115.4,
+        "bytes": 72914,
+        "elapsed_ms": 106.2,
         "ok": true
       },
       {
@@ -1208,7 +1208,7 @@
         "source_type": "public_api",
         "status": 200,
         "bytes": 2545,
-        "elapsed_ms": 182.6,
+        "elapsed_ms": 160.7,
         "ok": true
       },
       {
@@ -1217,7 +1217,7 @@
         "source_type": "sec_edgar_api",
         "status": 200,
         "bytes": 149078,
-        "elapsed_ms": 117.0,
+        "elapsed_ms": 129.2,
         "ok": true
       }
     ]

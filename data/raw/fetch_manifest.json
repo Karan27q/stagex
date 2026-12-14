@@ -1,6 +1,6 @@
 {
   "company": "Freshworks Inc.",
-  "fetched_at_utc": "2026-12-13T20:27:42.826385+00:00",
+  "fetched_at_utc": "2026-12-14T23:37:06.954830+00:00",
   "sources": [
     {
       "file": "freshworks_about.html",
@@ -8,7 +8,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 368790,
-      "elapsed_ms": 139.4,
+      "elapsed_ms": 88.8,
       "ok": true
     },
     {
@@ -17,7 +17,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 485611,
-      "elapsed_ms": 144.6,
+      "elapsed_ms": 127.5,
       "ok": true
     },
     {
@@ -26,7 +26,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 343003,
-      "elapsed_ms": 138.3,
+      "elapsed_ms": 83.2,
       "ok": true
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://www.freshworks.com/products/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 652916,
-      "elapsed_ms": 52.5,
+      "bytes": 652940,
+      "elapsed_ms": 65.6,
       "ok": true
     },
     {
@@ -43,8 +43,8 @@
       "url": "https://www.freshworks.com/company/partners/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 439645,
-      "elapsed_ms": 154.7,
+      "bytes": 439673,
+      "elapsed_ms": 133.1,
       "ok": true
     },
     {
@@ -53,7 +53,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 1033335,
-      "elapsed_ms": 101.6,
+      "elapsed_ms": 92.8,
       "ok": true
     },
     {
@@ -62,7 +62,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2093,
-      "elapsed_ms": 75.3,
+      "elapsed_ms": 247.5,
       "ok": true
     },
     {
@@ -71,7 +71,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 72914,
-      "elapsed_ms": 106.2,
+      "elapsed_ms": 93.7,
       "ok": true
     },
     {
@@ -80,7 +80,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2545,
-      "elapsed_ms": 160.7,
+      "elapsed_ms": 83.4,
       "ok": true
     },
     {
@@ -89,7 +89,7 @@
       "source_type": "sec_edgar_api",
       "status": 200,
       "bytes": 149078,
-      "elapsed_ms": 129.2,
+      "elapsed_ms": 116.1,
       "ok": true
     }
   ]

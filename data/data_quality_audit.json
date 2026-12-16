@@ -4,8 +4,8 @@
   "duplicates_removed": 1,
   "ai_mode": "Deterministic NLP Pipeline + Pydantic Validation (Gemini-ready)",
   "completeness_score_pct": 84.8,
-  "last_scraped_utc": "2026-12-16T01:39:12.253675+00:00",
-  "pipeline_updated_utc": "2026-12-16T01:39:14.369348+00:00",
+  "last_scraped_utc": "2026-12-16T16:22:08.094476+00:00",
+  "pipeline_updated_utc": "2026-12-16T16:22:09.711763+00:00",
   "missing_findings": [
     {
       "entity_type": "Executive / Leadership",
@@ -85,7 +85,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 368790,
-      "elapsed_ms": 141.9,
+      "elapsed_ms": 94.5,
       "ok": true
     },
     {
@@ -94,7 +94,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 485611,
-      "elapsed_ms": 198.2,
+      "elapsed_ms": 63.6,
       "ok": true
     },
     {
@@ -103,7 +103,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 343003,
-      "elapsed_ms": 155.3,
+      "elapsed_ms": 150.4,
       "ok": true
     },
     {
@@ -112,7 +112,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 653060,
-      "elapsed_ms": 147.8,
+      "elapsed_ms": 149.5,
       "ok": true
     },
     {
@@ -121,7 +121,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 439673,
-      "elapsed_ms": 189.4,
+      "elapsed_ms": 99.1,
       "ok": true
     },
     {
@@ -130,7 +130,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 1033335,
-      "elapsed_ms": 150.6,
+      "elapsed_ms": 123.0,
       "ok": true
     },
     {
@@ -139,7 +139,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2093,
-      "elapsed_ms": 68.5,
+      "elapsed_ms": 122.5,
       "ok": true
     },
     {
@@ -147,8 +147,8 @@
       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text|links|externallinks",
       "source_type": "public_api",
       "status": 200,
-      "bytes": 72890,
-      "elapsed_ms": 151.7,
+      "bytes": 72914,
+      "elapsed_ms": 171.4,
       "ok": true
     },
     {
@@ -157,7 +157,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2545,
-      "elapsed_ms": 232.1,
+      "elapsed_ms": 131.5,
       "ok": true
     },
     {
@@ -166,7 +166,7 @@
       "source_type": "sec_edgar_api",
       "status": 200,
       "bytes": 149230,
-      "elapsed_ms": 118.5,
+      "elapsed_ms": 58.1,
       "ok": true
     }
   ]

@@ -1,14 +1,14 @@
 {
   "company": "Freshworks Inc.",
-  "fetched_at_utc": "2026-12-16T16:22:08.094476+00:00",
+  "fetched_at_utc": "2026-12-17T11:58:00.657786+00:00",
   "sources": [
     {
       "file": "freshworks_about.html",
       "url": "https://www.freshworks.com/company/about/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 368790,
-      "elapsed_ms": 94.5,
+      "bytes": 368902,
+      "elapsed_ms": 132.0,
       "ok": true
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://www.freshworks.com/company/leadership/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 485611,
-      "elapsed_ms": 63.6,
+      "bytes": 485723,
+      "elapsed_ms": 92.5,
       "ok": true
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://www.freshworks.com/contact-us/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 343003,
-      "elapsed_ms": 150.4,
+      "bytes": 343115,
+      "elapsed_ms": 108.7,
       "ok": true
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://www.freshworks.com/products/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 653060,
-      "elapsed_ms": 149.5,
+      "bytes": 653172,
+      "elapsed_ms": 115.8,
       "ok": true
     },
     {
@@ -44,7 +44,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 439673,
-      "elapsed_ms": 99.1,
+      "elapsed_ms": 158.2,
       "ok": true
     },
     {
@@ -52,8 +52,8 @@
       "url": "https://www.freshworks.com/company/newsroom/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 1033335,
-      "elapsed_ms": 123.0,
+      "bytes": 1033447,
+      "elapsed_ms": 140.1,
       "ok": true
     },
     {
@@ -62,7 +62,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2093,
-      "elapsed_ms": 122.5,
+      "elapsed_ms": 106.2,
       "ok": true
     },
     {
@@ -70,8 +70,8 @@
       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text|links|externallinks",
       "source_type": "public_api",
       "status": 200,
-      "bytes": 72914,
-      "elapsed_ms": 171.4,
+      "bytes": 75912,
+      "elapsed_ms": 148.4,
       "ok": true
     },
     {
@@ -80,7 +80,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2545,
-      "elapsed_ms": 131.5,
+      "elapsed_ms": 188.1,
       "ok": true
     },
     {
@@ -89,7 +89,7 @@
       "source_type": "sec_edgar_api",
       "status": 200,
       "bytes": 149230,
-      "elapsed_ms": 58.1,
+      "elapsed_ms": 665.1,
       "ok": true
     }
   ]

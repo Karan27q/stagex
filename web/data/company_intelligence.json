@@ -1027,8 +1027,8 @@
     "duplicates_removed": 1,
     "ai_mode": "Deterministic NLP Pipeline + Pydantic Validation (Gemini-ready)",
     "completeness_score_pct": 84.8,
-    "last_scraped_utc": "2026-12-17T11:58:00.657786+00:00",
-    "pipeline_updated_utc": "2026-12-17T11:58:02.854590+00:00",
+    "last_scraped_utc": "2026-12-18T11:40:00.438133+00:00",
+    "pipeline_updated_utc": "2026-12-18T11:40:02.347361+00:00",
     "missing_findings": [
       {
         "entity_type": "Executive / Leadership",
@@ -1107,8 +1107,8 @@
         "url": "https://www.freshworks.com/company/about/",
         "source_type": "official_html",
         "status": 200,
-        "bytes": 368902,
-        "elapsed_ms": 132.0,
+        "bytes": 368851,
+        "elapsed_ms": 128.5,
         "ok": true
       },
       {
@@ -1116,8 +1116,8 @@
         "url": "https://www.freshworks.com/company/leadership/",
         "source_type": "official_html",
         "status": 200,
-        "bytes": 485723,
-        "elapsed_ms": 92.5,
+        "bytes": 485607,
+        "elapsed_ms": 98.3,
         "ok": true
       },
       {
@@ -1125,8 +1125,8 @@
         "url": "https://www.freshworks.com/contact-us/",
         "source_type": "official_html",
         "status": 200,
-        "bytes": 343115,
-        "elapsed_ms": 108.7,
+        "bytes": 343548,
+        "elapsed_ms": 163.3,
         "ok": true
       },
       {
@@ -1134,8 +1134,8 @@
         "url": "https://www.freshworks.com/products/",
         "source_type": "official_html",
         "status": 200,
-        "bytes": 653172,
-        "elapsed_ms": 115.8,
+        "bytes": 652942,
+        "elapsed_ms": 168.3,
         "ok": true
       },
       {
@@ -1143,8 +1143,8 @@
         "url": "https://www.freshworks.com/company/partners/",
         "source_type": "official_html",
         "status": 200,
-        "bytes": 439673,
-        "elapsed_ms": 158.2,
+        "bytes": 439669,
+        "elapsed_ms": 169.8,
         "ok": true
       },
       {
@@ -1152,8 +1152,8 @@
         "url": "https://www.freshworks.com/company/newsroom/",
         "source_type": "official_html",
         "status": 200,
-        "bytes": 1033447,
-        "elapsed_ms": 140.1,
+        "bytes": 1033356,
+        "elapsed_ms": 150.3,
         "ok": true
       },
       {
@@ -1162,7 +1162,7 @@
         "source_type": "public_api",
         "status": 200,
         "bytes": 2093,
-        "elapsed_ms": 106.2,
+        "elapsed_ms": 66.6,
         "ok": true
       },
       {
@@ -1170,8 +1170,8 @@
         "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text|links|externallinks",
         "source_type": "public_api",
         "status": 200,
-        "bytes": 75912,
-        "elapsed_ms": 148.4,
+        "bytes": 86522,
+        "elapsed_ms": 131.0,
         "ok": true
       },
       {
@@ -1180,7 +1180,7 @@
         "source_type": "public_api",
         "status": 200,
         "bytes": 2545,
-        "elapsed_ms": 188.1,
+        "elapsed_ms": 179.3,
         "ok": true
       },
       {
@@ -1188,8 +1188,8 @@
         "url": "https://data.sec.gov/submissions/CIK0001544522.json",
         "source_type": "sec_edgar_api",
         "status": 200,
-        "bytes": 149230,
-        "elapsed_ms": 665.1,
+        "bytes": 149395,
+        "elapsed_ms": 173.5,
         "ok": true
       }
     ]

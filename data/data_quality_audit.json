@@ -4,8 +4,8 @@
   "duplicates_removed": 1,
   "ai_mode": "Deterministic NLP Pipeline + Pydantic Validation (Gemini-ready)",
   "completeness_score_pct": 84.8,
-  "last_scraped_utc": "2026-12-24T12:52:05.423505+00:00",
-  "pipeline_updated_utc": "2026-12-24T12:52:07.828156+00:00",
+  "last_scraped_utc": "2026-12-25T12:42:42.067158+00:00",
+  "pipeline_updated_utc": "2026-12-25T12:42:43.468079+00:00",
   "missing_findings": [
     {
       "entity_type": "Executive / Leadership",
@@ -85,7 +85,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 368851,
-      "elapsed_ms": 106.7,
+      "elapsed_ms": 98.3,
       "ok": true
     },
     {
@@ -94,7 +94,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 485607,
-      "elapsed_ms": 90.3,
+      "elapsed_ms": 58.9,
       "ok": true
     },
     {
@@ -103,7 +103,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 343547,
-      "elapsed_ms": 134.9,
+      "elapsed_ms": 76.9,
       "ok": true
     },
     {
@@ -112,7 +112,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 652963,
-      "elapsed_ms": 110.1,
+      "elapsed_ms": 70.9,
       "ok": true
     },
     {
@@ -121,7 +121,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 439669,
-      "elapsed_ms": 78.8,
+      "elapsed_ms": 73.9,
       "ok": true
     },
     {
@@ -129,8 +129,8 @@
       "url": "https://www.freshworks.com/company/newsroom/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 1012482,
-      "elapsed_ms": 120.6,
+      "bytes": 1011727,
+      "elapsed_ms": 99.2,
       "ok": true
     },
     {
@@ -139,7 +139,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2093,
-      "elapsed_ms": 44.9,
+      "elapsed_ms": 69.8,
       "ok": true
     },
     {
@@ -148,7 +148,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 86520,
-      "elapsed_ms": 91.2,
+      "elapsed_ms": 228.4,
       "ok": true
     },
     {
@@ -157,7 +157,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2545,
-      "elapsed_ms": 108.4,
+      "elapsed_ms": 115.9,
       "ok": true
     },
     {
@@ -166,7 +166,7 @@
       "source_type": "sec_edgar_api",
       "status": 200,
       "bytes": 149395,
-      "elapsed_ms": 1194.5,
+      "elapsed_ms": 164.6,
       "ok": true
     }
   ]

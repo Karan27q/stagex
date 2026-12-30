@@ -1,6 +1,6 @@
 {
   "company": "Freshworks Inc.",
-  "fetched_at_utc": "2026-12-29T14:02:17.920861+00:00",
+  "fetched_at_utc": "2026-12-30T13:14:51.950007+00:00",
   "sources": [
     {
       "file": "freshworks_about.html",
@@ -8,7 +8,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 368851,
-      "elapsed_ms": 93.7,
+      "elapsed_ms": 149.7,
       "ok": true
     },
     {
@@ -17,7 +17,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 485607,
-      "elapsed_ms": 76.6,
+      "elapsed_ms": 58.2,
       "ok": true
     },
     {
@@ -26,7 +26,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 343547,
-      "elapsed_ms": 108.3,
+      "elapsed_ms": 124.2,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 652963,
-      "elapsed_ms": 90.9,
+      "elapsed_ms": 49.5,
       "ok": true
     },
     {
@@ -43,8 +43,8 @@
       "url": "https://www.freshworks.com/company/partners/",
       "source_type": "official_html",
       "status": 200,
-      "bytes": 439640,
-      "elapsed_ms": 141.4,
+      "bytes": 439669,
+      "elapsed_ms": 63.0,
       "ok": true
     },
     {
@@ -53,7 +53,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 1011727,
-      "elapsed_ms": 125.7,
+      "elapsed_ms": 62.9,
       "ok": true
     },
     {
@@ -62,7 +62,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2093,
-      "elapsed_ms": 55.0,
+      "elapsed_ms": 32.3,
       "ok": true
     },
     {
@@ -71,7 +71,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 86520,
-      "elapsed_ms": 146.5,
+      "elapsed_ms": 77.8,
       "ok": true
     },
     {
@@ -80,7 +80,7 @@
       "source_type": "public_api",
       "status": 200,
       "bytes": 2545,
-      "elapsed_ms": 146.0,
+      "elapsed_ms": 140.2,
       "ok": true
     },
     {
@@ -89,7 +89,7 @@
       "source_type": "sec_edgar_api",
       "status": 200,
       "bytes": 149395,
-      "elapsed_ms": 225.2,
+      "elapsed_ms": 96.6,
       "ok": true
     }
   ]

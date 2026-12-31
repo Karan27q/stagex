@@ -1027,8 +1027,8 @@
     "duplicates_removed": 1,
     "ai_mode": "Deterministic NLP Pipeline + Pydantic Validation (Gemini-ready)",
     "completeness_score_pct": 84.8,
-    "last_scraped_utc": "2026-12-30T13:14:51.950007+00:00",
-    "pipeline_updated_utc": "2026-12-30T13:14:53.286573+00:00",
+    "last_scraped_utc": "2026-12-31T13:32:22.871916+00:00",
+    "pipeline_updated_utc": "2026-12-31T13:32:24.228386+00:00",
     "missing_findings": [
       {
         "entity_type": "Executive / Leadership",
@@ -1108,7 +1108,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 368851,
-        "elapsed_ms": 149.7,
+        "elapsed_ms": 138.2,
         "ok": true
       },
       {
@@ -1117,7 +1117,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 485607,
-        "elapsed_ms": 58.2,
+        "elapsed_ms": 76.1,
         "ok": true
       },
       {
@@ -1126,7 +1126,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 343547,
-        "elapsed_ms": 124.2,
+        "elapsed_ms": 122.9,
         "ok": true
       },
       {
@@ -1134,8 +1134,8 @@
         "url": "https://www.freshworks.com/products/",
         "source_type": "official_html",
         "status": 200,
-        "bytes": 652963,
-        "elapsed_ms": 49.5,
+        "bytes": 652939,
+        "elapsed_ms": 124.0,
         "ok": true
       },
       {
@@ -1144,7 +1144,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 439669,
-        "elapsed_ms": 63.0,
+        "elapsed_ms": 80.4,
         "ok": true
       },
       {
@@ -1153,7 +1153,7 @@
         "source_type": "official_html",
         "status": 200,
         "bytes": 1011727,
-        "elapsed_ms": 62.9,
+        "elapsed_ms": 114.0,
         "ok": true
       },
       {
@@ -1162,7 +1162,7 @@
         "source_type": "public_api",
         "status": 200,
         "bytes": 2093,
-        "elapsed_ms": 32.3,
+        "elapsed_ms": 64.5,
         "ok": true
       },
       {
@@ -1171,7 +1171,7 @@
         "source_type": "public_api",
         "status": 200,
         "bytes": 86520,
-        "elapsed_ms": 77.8,
+        "elapsed_ms": 131.7,
         "ok": true
       },
       {
@@ -1180,7 +1180,7 @@
         "source_type": "public_api",
         "status": 200,
         "bytes": 2545,
-        "elapsed_ms": 140.2,
+        "elapsed_ms": 80.2,
         "ok": true
       },
       {
@@ -1189,7 +1189,7 @@
         "source_type": "sec_edgar_api",
         "status": 200,
         "bytes": 149395,
-        "elapsed_ms": 96.6,
+        "elapsed_ms": 185.5,
         "ok": true
       }
     ]

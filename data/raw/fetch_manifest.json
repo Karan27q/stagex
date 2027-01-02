@@ -1,6 +1,6 @@
 {
   "company": "Freshworks Inc.",
-  "fetched_at_utc": "2027-01-01T13:59:57.043668+00:00",
+  "fetched_at_utc": "2027-01-02T12:41:59.223526+00:00",
   "sources": [
     {
       "file": "freshworks_about.html",
@@ -8,7 +8,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 368851,
-      "elapsed_ms": 127.2,
+      "elapsed_ms": 76.8,
       "ok": true
     },
     {
@@ -17,7 +17,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 485607,
-      "elapsed_ms": 122.7,
+      "elapsed_ms": 91.4,
       "ok": true
     },
     {
@@ -26,7 +26,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 343547,
-      "elapsed_ms": 282.1,
+      "elapsed_ms": 87.0,
       "ok": true
     },
     {
@@ -35,7 +35,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 652963,
-      "elapsed_ms": 317.5,
+      "elapsed_ms": 90.1,
       "ok": true
     },
     {
@@ -44,7 +44,7 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 439669,
-      "elapsed_ms": 128.0,
+      "elapsed_ms": 70.3,
       "ok": true
     },
     {
@@ -53,35 +53,22 @@
       "source_type": "official_html",
       "status": 200,
       "bytes": 1011727,
-      "elapsed_ms": 184.7,
+      "elapsed_ms": 92.7,
       "ok": true
     },
     {
       "file": "wikipedia_summary.json",
       "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Freshworks",
       "source_type": "public_api",
-      "status": 200,
-      "bytes": 2093,
-      "elapsed_ms": 96.5,
-      "ok": true
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://en.wikipedia.org/api/rest_v1/page/summary/Freshworks"
     },
     {
       "file": "wikipedia_parse.json",
       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text|links|externallinks",
       "source_type": "public_api",
-      "status": 200,
-      "bytes": 86533,
-      "elapsed_ms": 118.6,
-      "ok": true
-    },
-    {
-      "file": "wikidata_entity.json",
-      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q117782453.json",
-      "source_type": "public_api",
-      "status": 200,
-      "bytes": 2545,
-      "elapsed_ms": 139.2,
-      "ok": true
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&format=json&prop=text%7Clinks%7Cexternallinks"
     },
     {
       "file": "sec_edgar_frsh.json",
@@ -89,7 +76,7 @@
       "source_type": "sec_edgar_api",
       "status": 200,
       "bytes": 149395,
-      "elapsed_ms": 97.3,
+      "elapsed_ms": 250.9,
       "ok": true
     }
   ]
